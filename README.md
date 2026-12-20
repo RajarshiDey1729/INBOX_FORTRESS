@@ -174,3 +174,11 @@ Current limitations include:
 ## License
 
 This repository is intended as an academic/project demonstration. Add a specific open-source license if the team decides to distribute the code under one.
+
+## Author
+
+**Rajarshi Dey**
+
+Computer Science And Engineering Student at SASTRA University
+
+Built as a personal project to explore Python programming, algorithm design, and Machine Learning techniques.
