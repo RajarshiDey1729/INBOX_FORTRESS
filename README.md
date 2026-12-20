@@ -2,12 +2,6 @@
 
 A from-scratch **Bernoulli Naive Bayes** spam classifier with both a command-line implementation and a Tkinter graphical user interface.
 
-## Team Members
-
-- Rajarshi Dey
-- Deepshi Saha
-- Ayush Banerjee
-
 ## Project Overview
 
 This project demonstrates a supervised machine-learning approach to classifying text messages as **spam** or **ham**.
